@@ -1,1 +1,115 @@
-<h1>سلام دنیا</h1> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behzad Shafiei | Resume</title>
+<meta name="description" content="Resume of Behzad Shafiei, M.Sc. student in Software at the University of Tehran.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1f2430;
+    --muted: #5b6475;
+    --accent: #1d4e89;
+    --rule: #cfd6e2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171d;
+      --text: #e6e9ef;
+      --muted: #a4adbd;
+      --accent: #7fb0ee;
+      --rule: #343b49;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0 auto;
+    max-width: 820px;
+    padding: 40px 24px 56px;
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header { text-align: center; margin-bottom: 8px; }
+  h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: .2px; }
+  .contact { color: var(--muted); font-size: .95rem; }
+  .contact span + span::before { content: "|"; margin: 0 .55em; color: var(--rule); }
+
+  h2 {
+    margin: 28px 0 10px;
+    padding-bottom: 4px;
+    font-size: 1.05rem;
+    font-variant: small-caps;
+    letter-spacing: .06em;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .row { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+  .row .when { font-style: italic; color: var(--muted); white-space: nowrap; font-size: .95rem; }
+  .row strong { font-weight: 650; }
+  .sub { margin: 0 0 12px; font-style: italic; color: var(--muted); }
+
+  ul { margin: 0; padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  li .when { float: right; margin-left: 16px; font-style: italic; color: var(--muted); font-size: .95rem; }
+  p { margin: 6px 0; }
+  .label { font-weight: 650; }
+
+  @media (max-width: 520px) {
+    body { padding: 28px 16px 40px; }
+    .row { flex-direction: column; gap: 0; }
+    li .when { float: none; display: block; margin: 0; }
+  }
+  @media print {
+    body { padding: 0; max-width: none; font-size: 11pt; }
+    a { color: inherit; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Behzad Shafiei</h1>
+  <div class="contact">
+    <span>Tehran, Iran</span><span><a href="mailto:bshafiei@ut.ac.ir">bshafiei@ut.ac.ir</a></span><span><a href="https://behzad-shafiei.github.io">behzad-shafiei.github.io</a></span>
+  </div>
+</header>
+
+<section>
+  <h2>Education</h2>
+  <div class="row"><strong>M.Sc. in Software</strong><span class="when">Sep 2026 – Present</span></div>
+  <p class="sub">University of Tehran</p>
+  <div class="row"><strong>B.Sc. in Computer Engineering</strong><span class="when">Oct 2021 – Jul 2026</span></div>
+  <p class="sub">Payame Noor University</p>
+</section>
+
+<section>
+  <h2>Honors and Awards</h2>
+  <ul>
+    <li><span class="when">Sep 2026</span>Ranked 22nd in the 32nd Iranian National Olympiad in Computer Engineering</li>
+    <li><span class="when">Sep 2026</span>Ranked 40th in the Master’s entrance exam in Computer Engineering</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Relevant Courses</h2>
+  <ul>
+    <li><span class="label">Advanced Mathematics:</span> Linear Algebra, Statistics and Probability, Statistical Inference, Discrete Mathematics</li>
+    <li><span class="label">Artificial Intelligence:</span> Algorithms (Grade: 20/20), Computational Intelligence (Grade: 18/20), Machine Learning, Data Mining, Signals and Systems, Intelligent Information Retrieval</li>
+    <li><span class="label">Networking and Systems:</span> CCNA, Linux Essentials</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Skills and Languages</h2>
+  <p><span class="label">Languages:</span> Persian (Native), English (Fluent)</p>
+  <p><span class="label">Technical skills:</span> Python, Machine Learning, NumPy, Pandas, Matplotlib, Data Analysis, Java, JavaScript, SQL, C#, C++, Git, Networking, Linux, CCNA</p>
+</section>
+
+</body>
+</html>
